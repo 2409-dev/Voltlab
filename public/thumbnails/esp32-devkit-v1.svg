@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#27272a" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="220" fill="#111216"/>
+  <rect width="320" height="220" fill="url(#grid)"/>
+  <rect x="8" y="8" width="304" height="204" rx="6" fill="none" stroke="#27272a" stroke-width="1"/>
+  <text x="18" y="26" fill="#f59e0b" font-family="monospace" font-size="11" font-weight="bold">WIFI-ESP32-V1</text>
+  <text x="302" y="26" text-anchor="end" fill="#71717a" font-family="monospace" font-size="10">VOLTLAB 3D</text>
+  
+      <rect x="74" y="58" width="172" height="114" rx="5" fill="#181b20" stroke="#475569" stroke-width="2"/>
+      <rect x="164" y="76" width="54" height="78" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+      <path d="M224 88 h14 v12 h-10 v12 h10 v12 h-10 v12 h10" fill="none" stroke="#eab308" stroke-width="2.2"/>
+      <rect x="66" y="100" width="16" height="30" rx="2" fill="#94a3b8"/>
+      <rect x="88" y="64" width="120" height="6" fill="#d97706" opacity="0.9"/>
+      <rect x="88" y="160" width="120" height="6" fill="#d97706" opacity="0.9"/>
+      <circle cx="94" cy="84" r="4" fill="#e2e8f0"/>
+      <circle cx="94" cy="146" r="4" fill="#e2e8f0"/>
+    
+  <text x="18" y="202" fill="#a1a1aa" font-family="monospace" font-size="10.5">Dual-Core 240MHz · WiFi/BLE</text>
+</svg>

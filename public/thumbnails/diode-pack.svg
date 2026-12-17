@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M 16 0 L 0 0 0 16" fill="none" stroke="#27272a" stroke-width="0.6" opacity="0.45"/></pattern></defs>
+  <rect width="320" height="220" fill="#111216"/><rect width="320" height="220" fill="url(#g)"/>
+  <rect x="8" y="8" width="304" height="204" rx="6" fill="none" stroke="#27272a" stroke-width="1"/>
+  <text x="18" y="26" fill="#f59e0b" font-family="monospace" font-size="11" font-weight="bold">CMP-1N4007-5819</text>
+  <text x="302" y="26" text-anchor="end" fill="#71717a" font-family="monospace" font-size="10">VOLTLAB 3D</text>
+  <line x1="56" y1="112" x2="264" y2="112" stroke="#cbd5e1" stroke-width="6"/><rect x="112" y="92" width="96" height="40" rx="4" fill="#1c1e22"/><rect x="184" y="92" width="16" height="40" fill="#cbd5e1"/>
+  <text x="18" y="202" fill="#a1aa9e" font-family="monospace" font-size="10.5">1N4007 + 1N5819 Schottky</text>
+</svg>

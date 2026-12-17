@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#27272a" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="220" fill="#111216"/>
+  <rect width="320" height="220" fill="url(#grid)"/>
+  <rect x="8" y="8" width="304" height="204" rx="6" fill="none" stroke="#27272a" stroke-width="1"/>
+  <text x="18" y="26" fill="#f59e0b" font-family="monospace" font-size="11" font-weight="bold">TST-DMM830</text>
+  <text x="302" y="26" text-anchor="end" fill="#71717a" font-family="monospace" font-size="10">VOLTLAB 3D</text>
+  
+      <rect x="108" y="34" width="104" height="162" rx="12" fill="#eab308" stroke="#ca8a04" stroke-width="2"/>
+      <rect x="116" y="42" width="88" height="146" rx="8" fill="#1e2024"/>
+      <rect x="126" y="52" width="68" height="36" rx="3" fill="#8ea38b" stroke="#475569" stroke-width="1.5"/>
+      <text x="160" y="76" text-anchor="middle" fill="#0f172a" font-family="monospace" font-size="16" font-weight="bold">05.00V</text>
+      <circle cx="160" cy="122" r="24" fill="#334155" stroke="#64748b" stroke-width="2"/>
+      <line x1="146" y1="108" x2="174" y2="136" stroke="#eab308" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="134" cy="168" r="7" fill="#dc2626" stroke="#cbd5e1" stroke-width="1.5"/>
+      <circle cx="160" cy="168" r="7" fill="#0f172a" stroke="#cbd5e1" stroke-width="1.5"/>
+      <circle cx="186" cy="168" r="7" fill="#dc2626" stroke="#cbd5e1" stroke-width="1.5"/>
+    
+  <text x="18" y="202" fill="#a1a1aa" font-family="monospace" font-size="10.5">AC/DC V · A · Ω · Continuity</text>
+</svg>

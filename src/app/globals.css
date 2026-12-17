@@ -1,0 +1,198 @@
+@import "tailwindcss";
+
+:root {
+  /* Precision Lab — Light Mode */
+  --bg: #FAFAFA;
+  --bg-canvas: #FAFAFA;
+  --card: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #F4F4F5;
+  --stage: #F4F4F5;
+  --border: #E4E4E7;
+  --border-subtle: #E4E4E7;
+  --border-strong: #D4D4D8;
+
+  --text-primary: #09090B;
+  --text-secondary: #3F3F46;
+  --text-muted: #71717A;
+
+  --cta-bg: #18181B;
+  --cta-fg: #FAFAFA;
+
+  /* Hardware Accent — Copper / Amber */
+  --accent: #D97706;
+  --accent-soft: rgba(217, 119, 6, 0.10);
+  --accent-emerald: #D97706;
+  --accent-emerald-soft: rgba(217, 119, 6, 0.10);
+  --accent-amber: #D97706;
+  --accent-amber-soft: rgba(217, 119, 6, 0.10);
+
+  /* Semantic Status */
+  --status-ok: #059669;
+  --status-ok-soft: rgba(5, 150, 105, 0.10);
+  --status-alert: #DC2626;
+  --status-alert-soft: rgba(220, 38, 38, 0.10);
+  --accent-danger: #DC2626;
+
+  --grid-line: rgba(9, 9, 11, 0.045);
+}
+
+.dark {
+  /* Precision Lab — Dark Mode */
+  --bg: #0D0E11;
+  --bg-canvas: #0D0E11;
+  --card: #15171C;
+  --bg-surface: #15171C;
+  --bg-elevated: #1C1F26;
+  --stage: #111216;
+  --border: #27272A;
+  --border-subtle: #27272A;
+  --border-strong: #3F3F46;
+
+  --text-primary: #F4F4F5;
+  --text-secondary: #D4D4D8;
+  --text-muted: #A1A1AA;
+
+  --cta-bg: #FAFAFA;
+  --cta-fg: #09090B;
+
+  /* Hardware Accent — Copper / Amber */
+  --accent: #F59E0B;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+  --accent-emerald: #F59E0B;
+  --accent-emerald-soft: rgba(245, 158, 11, 0.14);
+  --accent-amber: #F59E0B;
+  --accent-amber-soft: rgba(245, 158, 11, 0.14);
+
+  /* Semantic Status */
+  --status-ok: #10B981;
+  --status-ok-soft: rgba(16, 185, 129, 0.14);
+  --status-alert: #F87171;
+  --status-alert-soft: rgba(248, 113, 113, 0.14);
+  --accent-danger: #F87171;
+
+  --grid-line: rgba(244, 244, 245, 0.05);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.workbench-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.precision-cta {
+  background-color: var(--cta-bg);
+  color: var(--cta-fg);
+}
+
+.precision-cta:hover {
+  opacity: 0.9;
+}
+
+/* Model-viewer custom styling */
+model-viewer {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  --poster-color: transparent;
+}
+
+model-viewer::part(default-progress-bar) {
+  background-color: var(--accent);
+  height: 3px;
+}
+
+@keyframes pcbPulse {
+  0% {
+    stroke-dashoffset: 320;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes floatStage {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.pcb-trace-pulse {
+  stroke-dasharray: 28 292;
+  animation: pcbPulse 4.5s linear infinite;
+}
+
+.pcb-trace-pulse-slow {
+  stroke-dasharray: 22 298;
+  animation: pcbPulse 6.5s linear infinite reverse;
+}
+
+.telemetry-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.telemetry-marquee:hover {
+  animation-play-state: paused;
+}
+
+.stage-float {
+  animation: floatStage 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .pcb-trace-pulse,
+  .pcb-trace-pulse-slow,
+  .telemetry-marquee,
+  .stage-float {
+    animation: none !important;
+  }
+}

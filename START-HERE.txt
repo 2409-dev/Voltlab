@@ -1,0 +1,27 @@
+VOLTLAB - QUICK START GUIDE (NO TECH EXPERIENCE NEEDED)
+=======================================================
+
+WHAT TO DOWNLOAD FIRST:
+1. Download & install Node.js (choose the "LTS" button) from:
+   https://nodejs.org/
+   (Click Next -> Next -> Install, keep all default settings.)
+2. Make sure you have Chrome, Edge, Firefox, or Safari installed.
+
+HOW TO RUN VOLTLAB:
+1. Right-click this .zip file and click "Extract All..." to unzip it to a folder.
+2. Open the extracted folder.
+3. Right-click empty space inside the folder and click "Open in Terminal"
+   (Or click the top address bar in File Explorer, type cmd, and press Enter.)
+4. Type this command and press Enter (wait 1-2 minutes until it finishes):
+   npm install
+5. Type this command and press Enter:
+   npm run dev
+6. Open your browser and go to:
+   http://localhost:3000
+
+DEMO LOGIN ACCOUNTS (click "Sign In" at top-right):
+- Student account: student@voltlab.dev / Student@123
+- Admin account:   admin@voltlab.dev / Admin@123
+  (Admin lets you add/edit products, upload 3D .glb files, and click +/- stock buttons.)
+
+NOTE: Keep the Terminal window open while using the website. Press Ctrl + C in Terminal to stop it.
